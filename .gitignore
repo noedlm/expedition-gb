@@ -1,0 +1,23 @@
+# Build outputs
+*.gb
+*.gbc
+*.ihx
+*.map
+*.noi
+*.sym
+*.lst
+*.o
+*.adb
+*.cdb
+*.asm
+*.rst
+
+# Emulator / cart save data (do not commit)
+*.sav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
